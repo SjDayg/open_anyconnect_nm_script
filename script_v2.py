@@ -20,7 +20,7 @@ from time import sleep
 # password=your_password
 # [PARAMETERS]
 # group=Studierende
-# gwcert=pin-sha256:IobyPW8QKTOgOBxZEubzqnRrWKQeTqqX4vHRi/ePEQ4=
+# gwcert=pin-sha256:rdtyUzzoJzC9csn2mcK0to56jr7xbkhNKWbviHmtez0=
 # vpn_name=KF VPN
 # vpn_web_url=https://univpn.uni-graz.at/ub
 # vpn_gw_url=https://univpn.uni-graz.at/ub
